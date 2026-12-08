@@ -21,8 +21,9 @@
 ## About Me
 
 Software Engineer with 3+ years of experience building and optimizing software applications, backend services and scalable systems.
-
-I enjoy working on problems involving performance optimization, distributed computing, data consistency and system architecture.
+I'm most energized by problems at real-world system engineering and taking capability from prototype to something that survives production traffic, enterprise security requirements, and actual users.
+ 
+Outside work, I build, write and learn about distributed-systems problems like Inter service communication, Resilience, Concurrency, Routing and Cluster Orchestration..
 
 - Building backend applications using Java and Spring Boot.
 - Exploring distributed systems, database sharding and event-driven architectures.
@@ -119,18 +120,6 @@ A production-inspired username availability service using probabilistic data str
 - Handled false positives through database verification.
 
 [GitHub Repository](https://github.com/Deb-09/BloomFilterBackend) · [Medium Article](https://medium.com/@debjyoti.chakraborty.work/how-i-reduced-database-queries-by-93-using-a-bloom-filter-and-spring-boot-79abb73f9bea)
-
----
-
-username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
-
-<br/><br/>
-
-<img width="60%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" />
-
-</div>
 
 ---
 
