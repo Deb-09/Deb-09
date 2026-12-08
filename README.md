@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# DEBJYOTI CHAKRABORTY
+# DEB CHAKRABORTY
 
 ### Software Engineer | Backend & Distributed Systems
 
@@ -9,9 +9,9 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
-[![Medium](https://img.shields.io/badge/Medium-Articles-white?style=flat-square&logo=medium&logoColor=black)](YOUR_MEDIUM_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](http://www.linkedin.com/in/deb-chakraborty-155b18245)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/rubun/)
+[![Medium](https://img.shields.io/badge/Medium-Articles-white?style=flat-square&logo=medium&logoColor=black)](https://medium.com/@debjyoti.chakraborty.work/how-i-built-a-horizontally-sharded-wallet-system-using-spring-boot-and-the-saga-pattern-794de750babe?postPublishedType=initial)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:debjyoti.chakraborty.work@gmail.com)
 
 </div>
@@ -20,7 +20,7 @@
 
 ## About Me
 
-Software Engineer at **Tech Mahindra** with 2+ years of experience building and optimizing software applications, backend services and scalable systems.
+Software Engineer with 3+ years of experience building and optimizing software applications, backend services and scalable systems.
 
 I enjoy working on problems involving performance optimization, distributed computing, data consistency and system architecture.
 
@@ -99,7 +99,7 @@ A distributed wallet backend designed around horizontal database sharding and re
 - Implemented compensating workflows to maintain eventual consistency.
 - Prevented double-spending and write race conditions using pessimistic row-level locking and balance invariants.
 
-[GitHub Repository](YOUR_SHARDED_WALLET_REPO_URL) · [Medium Article](YOUR_SHARDED_WALLET_MEDIUM_URL)
+[GitHub Repository](https://github.com/Deb-09/Sharded-Wallet-Backend) · [Medium Article](https://medium.com/@debjyoti.chakraborty.work/how-i-built-a-horizontally-sharded-wallet-system-using-spring-boot-and-the-saga-pattern-794de750babe?postPublishedType=initial)
 
 ---
 
@@ -118,56 +118,11 @@ A production-inspired username availability service using probabilistic data str
 - Integrated the Bloom Filter with a persistent PostgreSQL datastore.
 - Handled false positives through database verification.
 
-[GitHub Repository](YOUR_BLOOM_FILTER_REPO_URL) · [Medium Article](https://medium.com/@debjyoti.chakraborty.work/how-i-reduced-database-queries-by-93-using-a-bloom-filter-and-spring-boot-79abb73f9bea)
+[GitHub Repository](https://github.com/Deb-09/BloomFilterBackend) · [Medium Article](https://medium.com/@debjyoti.chakraborty.work/how-i-reduced-database-queries-by-93-using-a-bloom-filter-and-spring-boot-79abb73f9bea)
 
 ---
 
-## Professional Experience
-
-### Software Engineer | Tech Mahindra
-<sub>March 2024 – Present</sub>
-
-Working on platform engineering, API optimization, performance improvements and CI/CD automation.
-
-- Refactored the platform data-fetching layer using GraphQL, reducing API payload size by 40% and latency by approximately 300ms.
-- Automated CI/CD pipelines using GitHub Actions and Buddy, reducing deployment time by approximately 40%.
-- Optimized web performance to achieve a 90+ Google PageSpeed score and reduce LCP by approximately 35%.
-- Architected asynchronous webhook ingestion handlers for inventory and order lifecycle synchronization across 3PL fulfillment services, handling peak bursts of 10k+ requests/sec with zero message loss.
-- Engineered modular micro-components across 50+ product variants using Strategy and Factory design patterns, reducing boilerplate code by approximately 35%.
-
----
-
-## Problem Solving
-
-<details>
-<summary><b>My DSA Journey</b></summary>
-
-<br/>
-
-- Solved 1,000+ problems across LeetCode and GeeksForGeeks.
-- Earned the 365 Days Consistency Badge.
-- Strong foundations in Data Structures and Algorithms.
-
-**Areas of Focus**
-
-- Graphs and Graph Algorithms
-- Dynamic Programming
-- Trees and Binary Search Trees
-- Greedy Algorithms
-- Sliding Window and Two Pointers
-- Heaps, Tries and Disjoint Set Union
-
-</details>
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-View_Profile-FFA116?style=flat-square&logo=leetcode)](YOUR_LEETCODE_URL)
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
 
@@ -176,17 +131,6 @@ Working on platform engineering, API optimization, performance improvements and 
 <img width="60%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" />
 
 </div>
-
----
-
-## Certifications & Leadership
-
-- **AWS Certified Cloud Practitioner**
-- Core member of CODE8 CLUB.
-- Led and mentored 150+ students across three flagship hackathons:
-  - HackMaze
-  - Dare to Debug
-  - BlindCode
 
 ---
 
