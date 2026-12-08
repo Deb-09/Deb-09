@@ -25,14 +25,13 @@ I'm most energized by problems at real-world system engineering and taking capab
  
 Outside work, I build, write and learn about distributed-systems problems like Inter service communication, Resilience, Concurrency, Routing and Cluster Orchestration..
 
-- Building backend applications using Java and Spring Boot.
+- I enjoy Building backend applications using Java and Spring Boot.
 - Exploring distributed systems, database sharding and event-driven architectures.
 - Working with Kafka, Redis, PostgreSQL and relational databases.
 - Experienced in CI/CD automation, Docker and AWS.
 - Interested in system design, concurrency and high-throughput applications.
 - Solved **1,000+ DSA problems** across LeetCode and GeeksForGeeks.
 
-Currently focused on building reliable, scalable backend systems and strengthening my understanding of distributed architectures.
 
 ---
 
